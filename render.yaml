@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: vector-team-connect
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: node --check server.mjs
+    startCommand: node server.mjs
+    healthCheckPath: /health.json
+    envVars:
+      - key: NODE_VERSION
+        value: '24'
